@@ -1,0 +1,13 @@
+[Unit]
+Description=Protect detector files with OverlayFS
+DefaultDependencies=no
+After=local-fs.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/local/bin/protect-detector.sh start
+ExecStop=/usr/local/bin/protect-detector.sh stop
+
+[Install]
+WantedBy=multi-user.target

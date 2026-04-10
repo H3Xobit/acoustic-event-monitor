@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# Runtime data
+logs/
+audio_clips/
+*.log
+
+# Training data (large)
+data/
+training_data/
+augmented_data/
+
+# Large binary artifacts
+*.tar
+*.tar.gz
+*.h5
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary
+*.tmp
+*.bak
+*.cache
